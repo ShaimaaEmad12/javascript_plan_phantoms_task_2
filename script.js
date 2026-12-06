@@ -1,3 +1,36 @@
+//task 1
+console.log(5+5);
+console.log('\n');
+
+console.log(2*5);
+console.log('\n');
+
+console.log(6**2);
+console.log('\n');
+
+console.log(10-3);
+console.log('\n');
+
+console.log(5/2);
+console.log('\n');
+
+console.log(5%4);
+console.log('\n');
+
+console.log(20==20);
+console.log('\n');
+console.log(5=='5');
+console.log('\n');
+
+console.log(10===10);
+console.log('\n');
+
+console.log(30==='30');
+console.log('\n');
+
+console.log((5+3)*2**3-10/2+7%3);
+console.log('\n');
+
 //task 1:Data types primitive
 let text="hello world";
 console.log(typeof text);
@@ -28,10 +61,7 @@ console.log('5'-'4');
 
 //task2
 console.log(typeof '5');
-
-
-
-
+console.log('\n');
 
 //task 1
 let num1=5;
