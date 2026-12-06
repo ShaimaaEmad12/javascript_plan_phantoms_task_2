@@ -1,15 +1,57 @@
+//task 1:Data types primitive
+let text="hello world";
+console.log(typeof text);
+console.log('\n');
+
+//number
+let number=50;
+console.log(typeof number);
+console.log('\n');
+
+//boolean
+let boolean=true;
+console.log(typeof boolean);
+console.log('\n');
+
+//null
+let null=null;
+console.log(typeof null);
+console.log('\n');
+
+//undefined
+let undefined=undefined;
+console.log(typeof undefined);
+console.log('\n');
+
+//task 2
+console.log('5'-'4');
+
+//task2
+console.log(typeof '5');
+
+
+
+
+
+//task 1
 let num1=5;
 let num2=4;
 console.log(`my num1 and num2 ${num1+num2}\n my num1 and num2 ${num1-num2}\n my num1 and num2 ${num1*num2}\n my num1 and num2 ${num1/num2}`)
-
-
+console.log('\n');
+//task 2
 let r=10;
 console.log(Math.PI*r*r)
 console.log(Math.PI*2*r)
 
+console.log('\n');
+//task 3
 let weight=100;
 let height=2;
 console.log(100/(2*2))
+
+console.log('\n');
+
+//task 4
 
 console.log(" exmple five comparison")
 let x="ahmed";
